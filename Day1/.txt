@@ -1,0 +1,8 @@
+/*.config()
+This is where the real work happens.
+Calling .config() tells dotenv to:
+Look for a file named .env
+Read its contents
+Parse KEY=VALUE pairs
+Inject them into process.env
+*/
